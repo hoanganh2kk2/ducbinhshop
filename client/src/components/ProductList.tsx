@@ -16,6 +16,7 @@ const products: ProductsType = [
     price: 999000,
     sizes: ["S", "M", "L", "XL", "XXL"],
     colors: ["gray", "purple", "green"],
+    colorsVN: ["Xám", "Tím", "Xanh lá"],
     images: {
       gray: "/products/1g.png",
       purple: "/products/1p.png",
@@ -32,6 +33,7 @@ const products: ProductsType = [
     price: 1499000,
     sizes: ["S", "M", "L", "XL"],
     colors: ["gray", "green"],
+    colorsVN: ["Xám", "Xanh lá"],
     images: { gray: "/products/2g.png", green: "/products/2gr.png" },
   },
   {
@@ -44,6 +46,7 @@ const products: ProductsType = [
     price: 1749000,
     sizes: ["S", "M", "L"],
     colors: ["green", "blue", "black"],
+    colorsVN: ["Xanh lá", "Xanh dương", "Đen"],
     images: {
       green: "/products/3gr.png",
       blue: "/products/3b.png",
@@ -60,6 +63,7 @@ const products: ProductsType = [
     price: 749000,
     sizes: ["S", "M", "L"],
     colors: ["white", "pink"],
+    colorsVN: ["Trắng", "Hồng"],
     images: { white: "/products/4w.png", pink: "/products/4p.png" },
   },
   {
@@ -72,6 +76,7 @@ const products: ProductsType = [
     price: 1249000,
     sizes: ["S", "M", "L"],
     colors: ["red", "orange", "black"],
+    colorsVN: ["Đỏ", "Cam", "Đen"],
     images: {
       red: "/products/5r.png",
       orange: "/products/5o.png",
@@ -88,6 +93,7 @@ const products: ProductsType = [
     price: 1499000,
     sizes: ["40", "42", "43", "44"],
     colors: ["gray", "white"],
+    colorsVN: ["Xám", "Trắng"],
     images: { gray: "/products/6g.png", white: "/products/6w.png" },
   },
   {
@@ -100,6 +106,7 @@ const products: ProductsType = [
     price: 1749900,
     sizes: ["40", "42", "43"],
     colors: ["gray", "pink"],
+    colorsVN: ["Xám", "Hồng"],
     images: { gray: "/products/7g.png", pink: "/products/7p.png" },
   },
   {
@@ -112,6 +119,7 @@ const products: ProductsType = [
     price: 1499000,
     sizes: ["S", "M", "L"],
     colors: ["blue", "green"],
+    colorsVN: ["Xanh dương", "Xanh lá"],
     images: { blue: "/products/8b.png", green: "/products/8gr.png" },
   },
 ];
