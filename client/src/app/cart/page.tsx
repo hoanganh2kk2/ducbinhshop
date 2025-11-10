@@ -198,11 +198,11 @@ const CartPage = () => {
             </div>
             <div className="flex justify-between text-sm">
               <p className="text-gray-500">Giảm giá (10%)</p>
-              <p className="font-medium">$ 10</p>
+              <p className="font-medium">10.000 ₫</p>
             </div>
             <div className="flex justify-between text-sm">
               <p className="text-gray-500">Phí vận chuyển</p>
-              <p className="font-medium">$ 10</p>
+              <p className="font-medium">10.000 ₫</p>
             </div>
             <hr className="border-gray-200" />
             <div className="flex justify-between">
